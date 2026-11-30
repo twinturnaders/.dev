@@ -1,0 +1,66 @@
+<div class="app-shell">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a routerLink="/" class="brand" (click)="closeMenu()">
+        <span class="brand-name">Brina Bright</span>
+        <span class="brand-tagline">Full-Stack Engineer</span>
+      </a>
+
+      <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav class="nav-links" [ngClass]="{ open: isMenuOpen }">
+        <a routerLink="/" routerLinkActive="active" (click)="closeMenu()" [routerLinkActiveOptions]="{ exact: true }">
+          Home
+        </a>
+        <a routerLink="/projects" routerLinkActive="active" (click)="closeMenu()">
+          Projects
+        </a>
+        <a routerLink="/experience" routerLinkActive="active" (click)="closeMenu()">
+          Experience
+        </a>
+        <a routerLink="/skills" routerLinkActive="active" (click)="closeMenu()">
+          Skills
+        </a>
+        <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">
+          Contact
+        </a>
+        <a
+          class="btn btn-primary"
+          href="/resumeApp/src/assets/brina_bright_resume1.pdf"
+          target="_blank"
+          rel="noopener"
+          (click)="closeMenu()"
+        >
+          Download Resume
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="main-inner">
+      <router-outlet></router-outlet>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© {{ Date() }} Brina Bright</span>
+      <span class="footer-separator">•</span>
+      <span>brina-bright.dev</span>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button
+    *ngIf="showBackToTop"
+    class="back-to-top"
+    type="button"
+    (click)="scrollToTop()"
+    aria-label="Back to top"
+  >
+    ↑
+  </button>
+</div>

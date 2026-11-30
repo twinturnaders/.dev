@@ -1,0 +1,64 @@
+<section class="hero" appScrollReveal>
+  <div class="hero-left">
+    <p class="eyebrow">Full-Stack Software Engineer · Remote · Production Experience</p>
+    <h1>Hi, I’m Brina Bright.</h1>
+    <p class="hero-lead">
+      I’m a full-stack software engineer with a knack for building software that solves real-world problems. I’ve designed, built, and deployed production applications, including UtilityWatch.org. My favorite stack (until proven otherwise) is PostgreSQL/PostGIS, Spring Boot, and Angular—but I’m flexible and happy to work with whatever tools get the job done. I work well independently, but I also love being in a room full of people from different departments, soaking up new ideas and solving problems together. Give me a new challenge, and I’m in my element.
+    </p>
+
+    <div class="hero-actions">
+      <a routerLink="/projects" class="btn btn-primary">View Projects</a>
+      <a routerLink="/experience" class="btn btn-secondary">Experience</a>
+    </div>
+
+    <div class="hero-highlights">
+      <div class="pill">PostgreSQL · PostGIS · Spring Boot</div>
+      <div class="pill">Angular 17+ · REST APIs · Docker</div>
+      <div class="pill">Remote · US (Montana) · AWS CP</div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-card">
+      <h2>How I work</h2>
+      <p>
+        I like to take a problem from “vague idea” to deployed reality: clarify the requirements, sketch the
+        data model, build the API, wire up the UI, and ship it in a containerized, observable way. I bring a
+        growth mindset and I’m comfortable learning whatever tools a team is already using.
+      </p>
+
+      <ul class="hero-list">
+        <li>Full-stack: Java / Spring Boot / Angular</li>
+        <li>Data-focused: PostgreSQL, PostGIS, SQL optimization</li>
+        <li>DevOps-aware: Docker, Nginx, CI/CD, cloud VMs</li>
+      </ul>
+
+      <a routerLink="/contact" class="link-cta">Open to remote full-stack/backend roles →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Interactive: What makes me unique -->
+<section class="unique" appScrollReveal>
+  <header class="unique-header">
+    <h2>What makes me unique</h2>
+
+  </header>
+
+  <div class="unique-grid">
+    <article
+      *ngFor="let point of uniquePoints; let i = index"
+      class="unique-card"
+      [ngClass]="{ active: i === activeIndex }"
+      (click)="setActive(i)"
+    >
+      <h3>{{ point.title }}</h3>
+      <p class="unique-summary">
+        {{ point.summary }}
+      </p>
+      <p class="unique-detail" *ngIf="i === activeIndex">
+        {{ point.detail }}
+      </p>
+    </article>
+  </div>
+</section>

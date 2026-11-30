@@ -1,0 +1,9 @@
+services:
+  brina-portfolio:
+    build:
+      context: resumeApp
+      dockerfile: Dockerfile
+    container_name: brina-portfolio
+    restart: unless-stopped
+    ports:
+    - "8083:80"

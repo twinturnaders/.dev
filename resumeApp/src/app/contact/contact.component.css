@@ -1,0 +1,49 @@
+.section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.contact-card {
+  background: #12141d;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 1.3rem 1.4rem;
+  max-width: 32rem;
+}
+
+.contact-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 0.9rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #a7725d;
+  color: #0b0c10;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #f5f5f5;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}

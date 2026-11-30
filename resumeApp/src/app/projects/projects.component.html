@@ -1,0 +1,152 @@
+<section appScrollReveal>
+  <header class="section-header">
+    <h1>Projects</h1>
+    <p>
+      A selection of real-world applications I’ve architected, built, and deployed end-to-end,
+      leveraging full-stack engineering and practical AI integration.
+    </p>
+  </header>
+
+  <!-- Featured: UtilityWatch -->
+  <article class="project-card" appScrollReveal>
+    <div class="project-header">
+      <h2>UtilityWatch</h2>
+      <span class="project-tag">Municipal Utility Rate Transparency</span>
+    </div>
+
+    <p class="project-body">
+      UtilityWatch ingests municipal water and sewer rate data into a geospatial database, allowing residents
+      to compare their town’s rates against nearby communities. It surfaces tiered pricing, fixed charges, and
+      confidence scores for data accuracy.
+    </p>
+
+    <div class="project-meta">
+      <div>
+        <h3>Tech Stack</h3>
+        <p>Java · Spring Boot · Angular 17+ · PostgreSQL · PostGIS · Docker · GitHub Actions · DigitalOcean</p>
+      </div>
+      <div>
+        <h3>What I Did</h3>
+        <ul>
+          <li>Modeled complex, disparate rate structures and geospatial data in PostgreSQL with PostGIS.</li>
+          <li>Built secure Spring Boot REST APIs for searching, comparing, and visualizing municipal rates.</li>
+          <li>Engineered CI/CD pipelines and deployed the containerized full-stack application to a DigitalOcean droplet via Nginx reverse proxy with TLS.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Roadmap & Future Iterations</h3>
+        <ul>
+          <li>Expand data ingestion to include gas and electricity utilities.</li>
+          <li>Scale the platform to support municipalities across additional states.</li>
+          <li>Introduce a crowd-sourced solar panel ROI calculator to help users determine cost-effectiveness in varying sunlight regions.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project-links">
+      <a href="https://github.com/twinturnaders/UtilityWatch1" target="_blank" rel="noopener" class="btn btn-secondary">View Code on GitHub</a>
+    </div>
+  </article>
+
+  <!-- Featured: RightsLocker -->
+  <article class="project-card" appScrollReveal>
+    <div class="project-header">
+      <h2>RightsLocker</h2>
+      <span class="project-tag">Evidence Integrity &amp; Chain of Custody</span>
+    </div>
+
+    <p class="project-body">
+      A privacy-first, court-ready platform for preserving the integrity of sensitive photo and video evidence.
+      Users can securely upload media, compute cryptographic hashes, log custody events, and generate redacted
+      derivatives that are safe for controlled sharing.
+    </p>
+
+    <div class="project-meta">
+      <div>
+        <h3>Tech Stack</h3>
+        <p>Java · Spring Boot · Angular · Docker · PostgreSQL · JWT · AWS S3 (Planned)</p>
+      </div>
+      <div>
+        <h3>What I Did</h3>
+        <ul>
+          <li>Designed REST APIs for secure evidence intake, cryptographic hashing, metadata tracking, and custody event logging.</li>
+          <li>Implemented strict PII handling, JWT-based authentication, and secure session management.</li>
+          <li>Containerized the backend and frontend, ensuring consistent, reproducible environments from local development to production.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Active Development & Roadmap</h3>
+        <ul>
+          <li>Advanced hash verification and audit trail search functionality.</li>
+          <li>AI-assisted PII detection to streamline the redaction workflow.</li>
+          <li>Dynamic mapping of applicable state and federal compliance laws to evidence types.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project-links">
+      <a href="https://github.com/twinturnaders/RightsLocker" target="_blank" rel="noopener" class="btn btn-secondary">View Code on GitHub</a>
+    </div>
+  </article>
+
+  <!-- Featured: LodeMetrics & LodeLabels -->
+  <article class="project-card" appScrollReveal>
+    <div class="project-header">
+      <h2>LodeMetrics &amp; LodeLabels</h2>
+      <span class="project-tag">AI-Powered Data Extraction &amp; Workflow Automation</span>
+    </div>
+
+    <p class="project-body">
+      Specialized utility applications designed to streamline inventory tracking and data labeling workflows.
+      These tools integrate AI image recognition to automate data extraction from visual inputs, drastically
+      reducing manual entry time and improving overall data accuracy.
+    </p>
+
+    <div class="project-meta">
+      <div>
+        <h3>Tech Stack</h3>
+        <p>Python · AI/Computer Vision APIs · REST APIs · PostgreSQL · Modern Frontend Framework</p>
+      </div>
+      <div>
+        <h3>What I Did</h3>
+        <ul>
+          <li>Integrated AI-powered image recognition models to parse and extract structured data from unstructured visual inputs.</li>
+          <li>Built backend data pipelines to process, validate, and store the extracted metrics securely.</li>
+          <li>Designed intuitive user interfaces to allow for quick human-in-the-loop verification and labeling.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project-links">
+      <a href="https://github.com/twinturnaders" target="_blank" rel="noopener" class="btn btn-secondary">View Repositories on GitHub</a>
+    </div>
+  </article>
+
+  <!-- Android Vacation Scheduler -->
+  <article class="project-card" appScrollReveal>
+    <div class="project-header">
+      <h2>Android Vacation Scheduler</h2>
+      <span class="project-tag">Mobile Development · Data Integrity</span>
+    </div>
+
+    <p class="project-body">
+      A native Android application for creating and managing complex vacation itineraries and excursions,
+      featuring strict validation around date ranges and relational data dependencies.
+    </p>
+
+    <div class="project-meta">
+      <div>
+        <h3>Tech Stack</h3>
+        <p>Kotlin · Android SDK · Room Database · ViewModel · ViewBinding</p>
+      </div>
+      <div>
+        <h3>What I Did</h3>
+        <ul>
+          <li>Architected local data models using Room, establishing complex relationships between vacation and excursion entities.</li>
+          <li>Implemented cascading validation rules to prevent the deletion of parent records with active dependencies.</li>
+          <li>Built an accessible, user-friendly UI for listing, editing, and searching itineraries.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</section>
