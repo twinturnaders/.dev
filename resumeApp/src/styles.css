@@ -1,14 +1,14 @@
 /* Scroll reveal animation */
-.scroll-reveal {
+/* Initial hidden state for elements with the appScrollReveal directive */
+.scroll-reveal-hidden {
   opacity: 0;
-  transform: translateY(16px);
-  transition:
-    opacity 0.4s ease-out,
-    transform 0.4s ease-out;
-  will-change: opacity, transform;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  will-change: opacity, transform; /* Performance optimization */
 }
 
-.scroll-reveal.is-visible {
+/* State when the directive adds the 'revealed' class */
+.scroll-reveal-hidden.revealed {
   opacity: 1;
   transform: translateY(0);
 }
